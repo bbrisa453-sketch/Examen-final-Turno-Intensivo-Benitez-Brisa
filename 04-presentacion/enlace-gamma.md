@@ -1,6 +1,6 @@
 # Presentación en Gamma
 
-- **Enlace público de Gamma:**
+- **Enlace público de Gamma:**https://gamma.app/docs/Burlas-y-circulacion-de-imagenes-en-el-grupo-de-mensajeria-nsei9njr4mpauub
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (tema, nombre, carrera)
