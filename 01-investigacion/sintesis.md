@@ -1,5 +1,5 @@
 # Síntesis (NotebookLM)
-
+https://notebook.google.com/notebook/da16db96-d627-4e13-8c2b-b0fc98d10af2
 **Pregunta de tu consigna:** ¿Qué le corresponde hacer a la preceptoría, y qué acciones conviene proponer para prevenir y abordar las situaciones de burlas en el grupo de mensajería del curso?
 
 ## Qué tenés que hacer
